@@ -2,7 +2,7 @@
   "name": "portafolio-wender",
   "version": "1.0.0",
   "private": true,
-  "homepage": "",
+  "homepage": "https://portafolio-wender.wenalexchona118.workers.dev",
   "type": "module",
   "scripts": {
     "construir": "node scripts/construir.mjs",

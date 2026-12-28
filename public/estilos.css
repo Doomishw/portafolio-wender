@@ -106,7 +106,7 @@ button { cursor: pointer; }
   .sobre-mi { grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); gap: 4rem; }
   .doble { grid-template-columns: 1fr 1fr; gap: 4rem; }
 }
-@container pagina (min-width: 44rem) {
+@container pagina (min-width: 36rem) {
   .portada { display: grid; grid-template-columns: minmax(0, 1fr) 40cqi; min-height: min(43rem, calc(100vh - 5rem)); align-items: center; }
   .saludo { grid-area: 1 / 1; padding: 3rem 0 3rem var(--margen); z-index: 1; }
   .retrato { grid-area: 1 / 2; position: absolute; inset: 0 0 0 auto; width: 46cqi; height: 100%; object-position: 50% 0;

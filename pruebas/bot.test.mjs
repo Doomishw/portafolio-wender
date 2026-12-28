@@ -36,6 +36,14 @@ test("si el primer modelo falla usa el segundo, y entiende su formato", async ()
   assert.equal(r.fuentes.length, 1);
 });
 
+test("Gemma va sin razonamiento, y si devuelve vacío responde el segundo modelo", async () => {
+  const AI = iaFalsa((m) => (m.includes("gemma") ? { choices: [{ message: { content: "" }, finish_reason: "length" }] } : { response: "Sí [1]" }));
+  const r = await (await pedir({ pregunta: "¿Sabe Python?" }, { AI })).json();
+  assert.match(r.modelo, /llama/);
+  const gemma = AI.llamadas.find((l) => l.modelo.includes("gemma"));
+  assert.equal(gemma.entrada.chat_template_kwargs.enable_thinking, false);
+});
+
 test("sin cupo de IA sigue respondiendo con búsqueda por palabras", async () => {
   const AI = { run: async () => { throw new Error("cupo agotado"); } };
   const r = await (await pedir({ pregunta: "¿Qué sabe de Python y SQL?" }, { AI })).json();

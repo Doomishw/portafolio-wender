@@ -1,5 +1,7 @@
 # Portafolio de Wender Chona, con un chat que responde sobre mi currículo
 
+**Ver el sitio:** https://portafolio-wender.wenalexchona118.workers.dev
+
 Página personal con un chat RAG (*Retrieval-Augmented Generation*: buscar primero en los documentos y responder con lo encontrado). Funciona completo en el plan gratuito de Cloudflare.
 
 ## Publicarlo por primera vez
@@ -21,9 +23,9 @@ No hace falta instalar Node.js ni usar la terminal. Cada vez que subas un cambio
 4. Si pide comandos: **Build command** vacío y **Deploy command** `npx wrangler deploy`.
 5. **Save and Deploy**. Al terminar aparece la dirección, que acaba en `.workers.dev`.
 
-### 3. Activar la imagen para LinkedIn
+### 3. Imagen para LinkedIn
 
-Copia la dirección del sitio en `"homepage"`, dentro de `package.json`, por ejemplo `"homepage": "https://portafolio-wender.TU-SUBDOMINIO.workers.dev"`, y sube el cambio.
+La dirección del sitio está en `"homepage"`, dentro de `package.json`. De ahí sale la imagen que aparece al compartir el enlace. Si cambias de dirección, actualízala ahí.
 
 ## Subir un cambio
 

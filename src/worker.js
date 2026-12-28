@@ -3,7 +3,15 @@ import { fragmentos } from "./conocimiento.js";
 import { buscarPorSignificado, buscarPorPalabras } from "./buscador.js";
 
 // Se prueban en orden: si el primero falla, responde el segundo.
-const MODELOS = ["@cf/google/gemma-4-26b-a4b-it", "@cf/meta/llama-3.1-8b-instruct-fp8-fast"];
+const MODELOS = [
+  {
+    id: "@cf/google/gemma-4-26b-a4b-it",
+    // Gemma 4 "razona" antes de contestar y puede gastar ahí todo el límite de texto.
+    // Para respuestas cortas no hace falta: apagarlo la hace más rápida y barata.
+    opciones: { max_completion_tokens: 400, chat_template_kwargs: { enable_thinking: false } },
+  },
+  { id: "@cf/meta/llama-3.1-8b-instruct-fp8-fast", opciones: { max_tokens: 400 } },
+];
 
 const MAX_PREGUNTA = 400; // caracteres
 const MAX_HISTORIAL = 6; // mensajes anteriores que recuerda
@@ -62,12 +70,14 @@ async function responderConIA(ai, pregunta, historial) {
     { role: "user", content: `DATOS:\n${datos}\n\nPREGUNTA: ${pregunta}` },
   ];
 
-  for (const modelo of MODELOS) {
+  for (const { id, opciones } of MODELOS) {
     try {
-      const texto = extraerTexto(await ai.run(modelo, { messages, max_tokens: 400, temperature: 0.2 }));
-      if (texto) return { modo: "ia", ...ordenarCitas(texto, encontrados) };
+      const resultado = await ai.run(id, { messages, temperature: 0.2, ...opciones });
+      const texto = extraerTexto(resultado);
+      if (texto) return { modo: "ia", modelo: id, ...ordenarCitas(texto, encontrados) };
+      console.warn(`${id} devolvió un texto vacío (${resultado?.choices?.[0]?.finish_reason ?? "sin motivo"})`);
     } catch (error) {
-      console.warn(`Falló ${modelo}: ${error.message}`);
+      console.warn(`Falló ${id}: ${error.message}`);
     }
   }
   throw new Error("Ningún modelo respondió");
