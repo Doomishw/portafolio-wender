@@ -1,0 +1,16 @@
+{
+  "name": "portafolio-wender",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "",
+  "type": "module",
+  "scripts": {
+    "construir": "node scripts/construir.mjs",
+    "probar": "node scripts/construir.mjs && node --test pruebas/*.test.mjs",
+    "local": "wrangler dev",
+    "publicar": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.36.0"
+  }
+}

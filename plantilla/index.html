@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wender Chona, ingeniero de sistemas</title>
+<meta name="description" content="Portafolio de Wender Chona, ingeniero de sistemas especializándose en inteligencia artificial, con un chat que responde preguntas sobre su perfil.">
+<meta property="og:title" content="Wender Chona, ingeniero de sistemas">
+<meta property="og:description" content="Pregúntale a mi currículo: un chat con RAG que responde y muestra de dónde sacó cada dato.">
+<meta property="og:type" content="website">
+<!--COMPARTIR-->
+<meta name="theme-color" content="#021634">
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<div class="pagina" id="pagina">
+  <header class="barra">
+    <a class="marca-sitio" href="#inicio">Wender Chona</a>
+    <nav aria-label="Secciones">
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button type="button" class="boton" id="imprimir">Guardar en PDF</button>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" id="inicio">
+      <div class="saludo">
+        <h1>Hola, soy <strong>Wender Chona.</strong> <span class="contorno">Ingeniero</span> <strong>de sistemas</strong> enfocado en <strong>IA.</strong></h1>
+        <p class="oficio">Uso modelos de lenguaje y automatización para resolver problemas de negocio.</p>
+        <form class="preguntar" data-chat>
+          <label for="pregunta-inicio">Pregúntale a mi currículo</label>
+          <div class="campo">
+            <input id="pregunta-inicio" name="pregunta" type="text" maxlength="400" autocomplete="off" enterkeyhint="send" placeholder="¿Qué quieres saber?">
+            <button type="submit" class="boton lleno">Preguntar</button>
+          </div>
+        </form>
+        <ul class="sugerencias" aria-label="Preguntas de ejemplo">
+          <li><button type="button" data-pregunta>¿Qué ha hecho con inteligencia artificial?</button></li>
+          <li><button type="button" data-pregunta>¿Qué estudió y dónde?</button></li>
+          <li><button type="button" data-pregunta>¿Cómo funciona este chat?</button></li>
+        </ul>
+      </div>
+      <img class="retrato" src="/imagenes/retrato.webp" srcset="/imagenes/retrato-chico.webp 640w, /imagenes/retrato.webp 1100w" sizes="(min-width: 62rem) 45vw, 100vw" width="1100" height="1473" alt="Retrato ilustrado de Wender Chona, con traje y corbata" fetchpriority="high">
+    </section>
+
+    <section class="seccion" id="habilidades" aria-labelledby="t-habilidades">
+      <h2 id="t-habilidades">Mis <strong>habilidades</strong></h2>
+      <!--SECCION:habilidades-->
+    </section>
+
+    <section class="seccion" id="proyectos" aria-labelledby="t-proyectos">
+      <h2 id="t-proyectos">Mis <strong>proyectos</strong></h2>
+      <!--PROYECTOS-->
+    </section>
+
+    <section class="seccion sobre-mi" id="sobre-mi" aria-labelledby="t-sobre-mi">
+      <img class="foto" src="/imagenes/foto.webp" width="720" height="900" alt="Foto de Wender Chona" loading="lazy">
+      <div>
+        <h2 id="t-sobre-mi">Sobre <strong>mí</strong></h2>
+        <!--SECCION:perfil-->
+      </div>
+    </section>
+
+    <section class="seccion doble" id="formacion" aria-label="Formación">
+      <div>
+        <h2>Mi <strong>educación</strong></h2>
+        <!--SECCION:educacion-->
+      </div>
+      <div>
+        <h2>Más <strong>sobre mi perfil</strong></h2>
+        <!--SECCION:formacion-->
+      </div>
+    </section>
+
+    <section class="seccion" id="contacto" aria-labelledby="t-contacto">
+      <h2 id="t-contacto"><strong>Contacto</strong></h2>
+      <!--SECCION:contacto-->
+    </section>
+  </main>
+</div>
+
+<button type="button" class="boton lleno abrir-chat" id="abrir-chat" aria-controls="chat" hidden>Pregúntale a mi currículo</button>
+
+<aside class="chat" id="chat" aria-labelledby="t-chat" hidden>
+  <div class="cabeza">
+    <h2 id="t-chat">Pregúntale a mi currículo</h2>
+    <button type="button" class="boton" id="cerrar-chat">Cerrar</button>
+  </div>
+  <div class="mensajes" id="mensajes" role="log" aria-live="polite" tabindex="0" aria-label="Conversación">
+    <p>Respondo con lo que dice esta página y resalto de dónde saqué cada dato.</p>
+  </div>
+  <form class="campo" data-chat>
+    <label class="oculto" for="pregunta">Tu pregunta</label>
+    <input id="pregunta" name="pregunta" type="text" maxlength="400" autocomplete="off" enterkeyhint="send" placeholder="Escribe tu pregunta">
+    <button type="submit" class="boton lleno">Preguntar</button>
+  </form>
+  <p class="aviso">Las respuestas las escribe una IA y pueden tener errores.</p>
+</aside>
+
+<script src="/chat.js" type="module"></script>
+</body>
+</html>
