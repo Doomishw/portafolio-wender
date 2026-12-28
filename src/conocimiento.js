@@ -64,19 +64,19 @@ export const fragmentos = [
     "id": "perfil-1",
     "titulo": "Perfil",
     "texto": "Perfil: Ingeniero de Sistemas recién egresado, cursando una Especialización en Inteligencia Artificial en UNIMINUTO. Tengo formación en desarrollo de software y análisis de datos, y conocimientos prácticos en Python y SQL.",
-    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad"
+    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad, ciudad, vive, donde, origen, pamplona, colombia"
   },
   {
     "id": "perfil-2",
     "titulo": "Perfil",
     "texto": "Perfil: Me enfoco en el uso de modelos de lenguaje extensos (LLM) y en la automatización de procesos para convertir problemas de negocio en soluciones eficientes.",
-    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad"
+    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad, ciudad, vive, donde, origen, pamplona, colombia"
   },
   {
     "id": "perfil-3",
     "titulo": "Perfil",
-    "texto": "Perfil: Soy proactivo, curioso y aprendo rápido. Tengo disponibilidad de traslado.",
-    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad"
+    "texto": "Perfil: Soy de Pamplona, Norte de Santander (Colombia), y tengo disponibilidad de traslado. Soy proactivo, curioso y aprendo rápido.",
+    "claves": "quien es, perfil, resumen, presentacion, fortalezas, traslado, mudarse, disponibilidad, ciudad, vive, donde, origen, pamplona, colombia"
   },
   {
     "id": "educacion-1",
@@ -147,26 +147,26 @@ export const fragmentos = [
   {
     "id": "formacion-1",
     "titulo": "Certificaciones, idiomas e intereses",
-    "texto": "Certificaciones, idiomas e intereses: IBM AI Developer. Certificado profesional en Coursera, en curso.",
-    "claves": "certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
+    "texto": "Certificaciones, idiomas e intereses: Certificado profesional IBM AI Developer. IBM y Coursera, diciembre de 2026. Son 10 cursos sobre desarrollo de aplicaciones web y soluciones de IA generativa con Python, Flask, HTML, CSS y JavaScript. Verificar certificado",
+    "claves": "certificado, certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
   },
   {
     "id": "formacion-2",
     "titulo": "Certificaciones, idiomas e intereses",
     "texto": "Certificaciones, idiomas e intereses: Tarjeta profesional. Activa.",
-    "claves": "certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
+    "claves": "certificado, certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
   },
   {
     "id": "formacion-3",
     "titulo": "Certificaciones, idiomas e intereses",
     "texto": "Certificaciones, idiomas e intereses: Inglés B1. Lectura de documentación técnica y recursos de aprendizaje.",
-    "claves": "certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
+    "claves": "certificado, certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
   },
   {
     "id": "formacion-4",
     "titulo": "Certificaciones, idiomas e intereses",
     "texto": "Certificaciones, idiomas e intereses: Áreas de interés. Construcción de herramientas internas basadas en IA y automatización de procesos operativos.",
-    "claves": "certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
+    "claves": "certificado, certificados, certificaciones, cursos, coursera, ibm, tarjeta profesional, intereses, idiomas, ingles, english"
   },
   {
     "id": "contacto-1",
